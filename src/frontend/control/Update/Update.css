@@ -1,0 +1,21 @@
+.update-icon-container {
+    background-color: #C77A04;
+    border-radius: 5px;
+    padding-top:3px;
+    position: relative;
+    cursor: pointer;
+    transition: width 0.3s, height 0.3s;
+    width: 30px;
+    height: 30px;
+    box-shadow: 0 1px 6px #000;
+
+}
+
+.update-icon {
+    color: black;
+}
+
+/* Add hover effect to enlighten the button */
+.update-icon-container:hover {
+    filter: brightness(1.2);
+}

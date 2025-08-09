@@ -1,0 +1,108 @@
+.electromobility-icon-container {
+    background-color: white;
+    border-radius: 5px;
+    position: relative;
+    cursor: pointer;
+    transition: width 0.3s, height 0.3s;
+}
+
+.electromobility-icon-container.collapsed {
+    width: 30px;
+    height: 30px;
+    box-shadow: 0 1px 6px #000;
+    padding-top:2px
+}
+
+.electromobility-icon-container.expanded {
+    width: 320px;
+    height: 220px;
+}
+
+.electromobility-icon {
+    color: black;
+}
+
+.electromobility-form {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.electromobility-close-icon {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+}
+
+.electromobility-proceed-button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #C77A04;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.electromobility-proceed-button:hover {
+    background-color: #C77A04;
+}
+
+.electromobility-slider-thumb {
+    color: #C77A04;
+}
+
+.electromobility-slider-track {
+    color: #C77A04;
+}
+
+.electromobility-slider-rail {
+    color: #C77A04;
+}
+
+.electromobility-banner {
+    color: #C77A04; /* Même couleur que le slider */
+    text-align: center;
+    border-bottom: 1px solid #C77A04; /* Souligné sur toute la largeur */
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.electromobility-sliders-container {
+    display: flex;
+    padding:2px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.electromobility-slider {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.electromobility-local-container {
+    display: flex;
+    padding:2px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.electromobility-power-input {
+    width: 50%;
+    padding: 5px;
+    border: 0.5px solid #C77A04;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.electromobility-local {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

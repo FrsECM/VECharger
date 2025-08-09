@@ -1,0 +1,4 @@
+django
+typer
+requests
+django-cors-headers
